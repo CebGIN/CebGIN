@@ -6,7 +6,7 @@ Computer Engineering student at Universidad Rafael Urdaneta (Maracaibo, Venezuel
 
 - **Open to:** remote freelance / contract work (10–15 h/week, async-friendly)
 - **Currently:** 3D Godot game project, C++ tools for Godot and terminal engines
-- **Portfolio:** [cebgin.github.io](https://cebgin.github.io) · **Contact:** [iriarteN.cebrianG@gmail.com](mailto:iriarteN.cebrianG@gmail.com) · [LinkedIn](https://www.linkedin.com/in/cebrian-iriarte-1a61b0445/)
+- **Portfolio:** [cebgin.github.io](https://cebgin.github.io) · **Contact:** [cebrian.iriarte.contact@gmail.com](mailto:cebrian.iriarte.contact@gmail.com) · [LinkedIn](https://www.linkedin.com/in/cebrian-iriarte-1a61b0445/)
 
 ## Featured projects
 
